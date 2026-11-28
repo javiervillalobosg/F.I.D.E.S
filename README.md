@@ -71,5 +71,6 @@ python -m pytest -q
 
 ```
 docker build -t fides .
-docker run --rm -v "%cd%":/data fides analyze foto.jpg
+docker run --rm -v "${PWD}:/data" fides analyze foto.jpg
+docker run --rm -v "${PWD}:/data" fides verify
 ```
